@@ -4,6 +4,11 @@ This repository is an exact copy of the NOC-X system running in production at
 `https://nms.bandokios.com`, taken from the VPS on 2026-11-26 (release
 `20261124-redesign`, served from `/opt/nocx/current`).
 
+## Documentation
+
+System design documentation (architecture, frontend, backend, API, database,
+security, deployment and a design review) is in [docs/](docs/README.md).
+
 ## Contents
 
 | Path | What it is |
