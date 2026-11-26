@@ -24,7 +24,7 @@ hourly scheduled task.
 
 | Responsibility | Behaviour |
 |---|---|
-| Host check | Only `Host: nms.bandokios.com` or `127.0.0.1:3000` is accepted; anything else gets `421` |
+| Host check | Only `Host: <production-domain>` or `127.0.0.1:3000` is accepted; anything else gets `421` |
 | Header hygiene | Drops client-supplied `cf-connecting-ip`, `forwarded`, `x-forwarded-*`, `x-nocx-client-ip` and the `oai-authenticated-user-*` identity headers. It then sets `cf-connecting-ip` from nginx's `X-Nocx-Client-IP` if that is a valid IP, or else from the socket address |
 | Body limit | Streams the body and returns `413` above 2 MB |
 | Health | `GET /_health` → `{"status":"ok"}` with no DB access |

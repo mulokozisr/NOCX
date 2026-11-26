@@ -120,7 +120,7 @@ explicitly authorized:
 | `NOCX_WG_SNMP_LEGACY_IDS` / `_B64` | `/etc/nocx/runtime.env` | Preserved credentials for 3 earlier MikroTik enrollments |
 | `NOCX_OWNER_SETUP_TOKEN` / `_EXPIRES` | Runtime env (only while bootstrapping) | `/owner-setup` |
 | Backup password, SSH key, SSH config, known hosts | `/etc/nocx/backup-*` | restic over SFTP |
-| TLS key | `/etc/letsencrypt/live/nms.bandokios.com/` | nginx |
+| TLS key | `/etc/letsencrypt/live/<production-domain>/` | nginx |
 | `prerenderSecret` | `dist/server/vinext-server.json` (redacted) | Build only; not read in production |
 
 ## 6.4 Security tests in the repository

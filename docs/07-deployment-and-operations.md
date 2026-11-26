@@ -6,7 +6,7 @@ See also [deploy/README.md](../deploy/README.md), which this document builds on.
 
 ```mermaid
 flowchart TB
-  DNS[nms.bandokios.com] --> CF[Cloudflare proxy]
+  DNS[Production domain] --> CF[Cloudflare proxy]
   CF -->|443| NG
   subgraph VPS["VPS (single node)"]
     NG[nginx<br/>nms-http.conf: ACME + 301<br/>nms-https.conf: proxy → 127.0.0.1:3000]
@@ -113,7 +113,7 @@ rotated from Settings → Collectors.
 
 ```sh
 NOCX_RELEASE=$PWD NOCX_DATABASE=/path/to/copy.sqlite \
-NOCX_PUBLIC_ORIGIN=https://nms.bandokios.com node runtime/server.mjs
+NOCX_PUBLIC_ORIGIN=https://<production-domain> node runtime/server.mjs
 ```
 
 The Host check only allows the public host or `127.0.0.1:3000`, so browse to

@@ -6,7 +6,7 @@ forbidden or bad origin, `409` precondition changed, `410` disabled, `413` too
 large, `422` validation failed, `429` rate limited, `503` temporarily unavailable.
 
 State-changing staff requests need the session cookie, `Origin:
-https://nms.bandokios.com` and `Content-Type: application/json`. Most write
+https://<production-domain>` and `Content-Type: application/json`. Most write
 endpoints take a JSON body with an `action` field (see backend doc §3.8).
 
 **Columns.** *Write perm* is the permission `authorizeRequest` checks for

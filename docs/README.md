@@ -3,7 +3,8 @@
 NOC-X is a network operations center (NOC) platform for an ISP or managed-network
 operator. Staff use it to monitor routers and customer services, handle incidents,
 onboard new devices over WireGuard, and keep audit evidence for every operational
-decision. It runs in production at `https://nms.bandokios.com`.
+decision. It runs in production on a public HTTPS domain, referred to in these
+documents as `<production-domain>`.
 
 This documentation describes the system as deployed (release `20261124-redesign`).
 The page and API source isn't in this repository, only the compiled build
